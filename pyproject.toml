@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "afterbell-framecheck"
+version = "0.1.0"
+description = "Local read-only video frame QA for short animations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+afterbell-framecheck = "afterbell_framecheck.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["afterbell_framecheck*"]

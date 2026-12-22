@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.json
+!tests/*.json
+.DS_Store
