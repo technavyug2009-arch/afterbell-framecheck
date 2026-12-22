@@ -9,6 +9,7 @@ description = "Local read-only video frame QA for short animations"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
+license = {file = "LICENSE"}
 
 [project.scripts]
 afterbell-framecheck = "afterbell_framecheck.__main__:main"

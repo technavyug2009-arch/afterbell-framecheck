@@ -20,7 +20,7 @@ A successful render isn't always a clean render. FrameCheck looks at decoded vid
 
 **Validated locally:** seven automated tests and 2,952 decoded frames across two existing Afterbell animation exports.
 
-> Release-preparation draft. The source is in a private review repository and has not been publicly released. The proposed license needs the rights holder's review before distribution.
+> Public source release under the [MIT License](LICENSE).
 
 ## What it checks
 
@@ -80,7 +80,7 @@ The integration test creates an original synthetic video in a temporary director
 
 ## Project scope
 
-Only a standalone source implementation and synthetic tests are included. No Afterbell film masters, private projects, user data, credentials, Pacifier AI internals beyond the public-intended scanner concept, or third-party assets are distributed here. See CONTRIBUTING.md and the proposed licensing text.
+Only a standalone source implementation and synthetic tests are included. No Afterbell film masters, private projects, user data, credentials, Pacifier AI internals beyond the public-intended scanner concept, or third-party assets are distributed here. See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).
 
 ## Roadmap
 
